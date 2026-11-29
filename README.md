@@ -5,8 +5,8 @@ Submitted by: Khushi Yadav (23B0304)
 
 | | |
 |---|---|
-| Live app | https://campusfest-growth-center-nu.vercel.app |
-| Repo | https://github.com/KhushiYadav18/RISA_assessment |
+| Live app | https://risa-ashen.vercel.app |
+| Repo | https://github.com/KhushiYadav18/RISA |
 
 A working analytics dashboard, campaign and task management tool, and an embedded AI growth analyst that reads the live database. Built on the provided Attendee Growth Dataset (fictional CampusFest 2025, 15 Jan to 20 Apr 2025) plus a clearly labelled simulated plan layer for the Delhi NCR edition.
 
