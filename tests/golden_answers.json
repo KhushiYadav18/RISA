@@ -1,0 +1,187 @@
+{
+  "as_of_2025-04-20": {
+    "unique_visitors": 2050,
+    "registrations": 2840,
+    "confirmed": 2540,
+    "net_spend": 274000,
+    "by_campaign": [
+      {
+        "index": "C01",
+        "spend": 42000,
+        "identified": 600,
+        "registered": 520,
+        "confirmed": 480,
+        "attended": 390,
+        "cpa": 107.7,
+        "showup": 0.812,
+        "name": "Campus Ambassadors"
+      },
+      {
+        "index": "C02",
+        "spend": 93000,
+        "identified": 960,
+        "registered": 680,
+        "confirmed": 580,
+        "attended": 340,
+        "cpa": 273.5,
+        "showup": 0.586,
+        "name": "Paid Social"
+      },
+      {
+        "index": "C03",
+        "spend": 59000,
+        "identified": 490,
+        "registered": 350,
+        "confirmed": 290,
+        "attended": 175,
+        "cpa": 337.1,
+        "showup": 0.603,
+        "name": "Creator Partners"
+      },
+      {
+        "index": "C04",
+        "spend": 31000,
+        "identified": 500,
+        "registered": 450,
+        "confirmed": 420,
+        "attended": 385,
+        "cpa": 80.5,
+        "showup": 0.917,
+        "name": "College Partnerships"
+      },
+      {
+        "index": "C05",
+        "spend": 19000,
+        "identified": 410,
+        "registered": 350,
+        "confirmed": 320,
+        "attended": 275,
+        "cpa": 69.1,
+        "showup": 0.859,
+        "name": "Student Referrals"
+      },
+      {
+        "index": "C06",
+        "spend": 14000,
+        "identified": 290,
+        "registered": 290,
+        "confirmed": 265,
+        "attended": 195,
+        "cpa": 71.8,
+        "showup": 0.736,
+        "name": "Organic Search"
+      },
+      {
+        "index": "C07",
+        "spend": 16000,
+        "identified": 250,
+        "registered": 200,
+        "confirmed": 185,
+        "attended": 165,
+        "cpa": 97.0,
+        "showup": 0.892,
+        "name": "Community Groups"
+      }
+    ]
+  },
+  "as_of_2025-03-31": {
+    "unique_visitors": 0,
+    "registrations": 2377,
+    "confirmed": 2002,
+    "net_spend": 248150
+  },
+  "projection_default": {
+    "by_campaign": [
+      {
+        "campaign_id": "C01",
+        "projected": 509
+      },
+      {
+        "campaign_id": "C02",
+        "projected": 146
+      },
+      {
+        "campaign_id": "C03",
+        "projected": 74
+      },
+      {
+        "campaign_id": "C04",
+        "projected": 642
+      },
+      {
+        "campaign_id": "C05",
+        "projected": 389
+      },
+      {
+        "campaign_id": "C06",
+        "projected": 205
+      },
+      {
+        "campaign_id": "C07",
+        "projected": 194
+      },
+      {
+        "campaign_id": "C08",
+        "projected": 150
+      },
+      {
+        "campaign_id": "C09",
+        "projected": 80
+      }
+    ],
+    "campaigns_total": 2389,
+    "base_case": 2514,
+    "plan_target": 2450
+  },
+  "projection_c04_budget_40000": {
+    "by_campaign": [
+      {
+        "campaign_id": "C01",
+        "projected": 509
+      },
+      {
+        "campaign_id": "C02",
+        "projected": 146
+      },
+      {
+        "campaign_id": "C03",
+        "projected": 74
+      },
+      {
+        "campaign_id": "C04",
+        "projected": 465
+      },
+      {
+        "campaign_id": "C05",
+        "projected": 389
+      },
+      {
+        "campaign_id": "C06",
+        "projected": 205
+      },
+      {
+        "campaign_id": "C07",
+        "projected": 194
+      },
+      {
+        "campaign_id": "C08",
+        "projected": 150
+      },
+      {
+        "campaign_id": "C09",
+        "projected": 80
+      }
+    ],
+    "campaigns_total": 2212,
+    "base_case": 2337,
+    "plan_target": 2450
+  },
+  "whatif_30000_creator_to_college": {
+    "lost": 88.98305084745762,
+    "gained": 266.1290322580645
+  },
+  "whatif_60000_creator_to_college": {
+    "lost": 177.96610169491524,
+    "gained": 532.258064516129
+  }
+}
